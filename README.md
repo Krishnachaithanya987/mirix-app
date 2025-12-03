@@ -85,3 +85,4 @@ Your MIRIX application should now be fully running and connected.
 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
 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
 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
+https://github.com/Krishnachaithanya987/mirix-app.git
