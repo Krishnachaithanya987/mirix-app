@@ -4,7 +4,6 @@ python-multipart
 sqlalchemy
 numpy
 pandas
-# AI & ML
 torch
 transformers
 sentence-transformers
@@ -15,12 +14,11 @@ langchain-community
 langchain-core
 google-generativeai
 openai
-# Utilities
 pypdf
 pillow
 python-docx
 python-dotenv
 requests
 aiohttp
-# Monitoring (Optional but good)
 watchdog
+python-magic
